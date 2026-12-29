@@ -1,0 +1,7 @@
+<svg width="900" height="360" viewBox="0 0 900 360" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="360" fill="#103f46"/><path fill="#18555d" d="M0 0H510L350 100H0ZM900 360H420L570 266H900Z"/>
+<g fill="#f6edcf" font-family="Arial"><text x="55" y="62" font-size="26">FERRY / 03</text><text x="710" y="62" font-size="21">EASTBOUND</text></g>
+<path d="M130 182H770" stroke="#50797b" stroke-width="12"/><path d="M130 182h560" stroke="#ffb363" stroke-width="12"/>
+<g fill="#103f46" stroke="#fff3cc" stroke-width="6"><circle cx="130" cy="182" r="13"/><circle cx="450" cy="182" r="13"/><circle cx="770" cy="182" r="13"/></g>
+<g transform="translate(690,182)" fill="#ff7046"><circle r="23"/><path fill="white" d="M-15 -2H15L8 8H-8ZM-8 -5V-12H6V-5Z"/></g>
+<g font-family="Arial" font-size="21" text-anchor="middle"><text x="130" y="248" fill="#fff3cc">PIER A</text><text x="450" y="248" fill="#fff3cc">CENTRAL</text><text x="770" y="248" fill="#ffb363">PIER C</text></g><rect x="0" y="0" width="150" height="360" fill="#f5efe0"/></svg>

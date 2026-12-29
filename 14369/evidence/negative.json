@@ -1,0 +1,214 @@
+{
+  "target": "reference",
+  "bad": true,
+  "passed": 13,
+  "total": 14,
+  "first": {
+    "step": 10,
+    "id": "R3",
+    "field": "injection dx",
+    "actual": 4,
+    "expected": 3,
+    "ok": false,
+    "snapshot": {
+      "counts": [
+        0,
+        646,
+        0
+      ],
+      "dx": 4,
+      "frame": 60
+    }
+  },
+  "rows": [
+    {
+      "step": 1,
+      "id": "R2",
+      "field": "frame 0 dx",
+      "actual": true,
+      "expected": true,
+      "ok": true,
+      "snapshot": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "dx": 0,
+        "frame": 0
+      }
+    },
+    {
+      "step": 2,
+      "id": "R2",
+      "field": "anchor 0",
+      "actual": 130,
+      "expected": 130,
+      "ok": true
+    },
+    {
+      "step": 3,
+      "id": "R2",
+      "field": "pixels 0",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "ok": true
+    },
+    {
+      "step": 4,
+      "id": "R2",
+      "field": "frame 60 dx",
+      "actual": true,
+      "expected": true,
+      "ok": true,
+      "snapshot": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "dx": 0,
+        "frame": 60
+      }
+    },
+    {
+      "step": 5,
+      "id": "R2",
+      "field": "anchor 60",
+      "actual": 450,
+      "expected": 450,
+      "ok": true
+    },
+    {
+      "step": 6,
+      "id": "R2",
+      "field": "pixels 60",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "ok": true
+    },
+    {
+      "step": 7,
+      "id": "R2",
+      "field": "frame 105 dx",
+      "actual": true,
+      "expected": true,
+      "ok": true,
+      "snapshot": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "dx": 0,
+        "frame": 105
+      }
+    },
+    {
+      "step": 8,
+      "id": "R2",
+      "field": "anchor 105",
+      "actual": 690,
+      "expected": 690,
+      "ok": true
+    },
+    {
+      "step": 9,
+      "id": "R2",
+      "field": "pixels 105",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "ok": true
+    },
+    {
+      "step": 10,
+      "id": "R3",
+      "field": "injection dx",
+      "actual": 4,
+      "expected": 3,
+      "ok": false,
+      "snapshot": {
+        "counts": [
+          0,
+          646,
+          0
+        ],
+        "dx": 4,
+        "frame": 60
+      }
+    },
+    {
+      "step": 11,
+      "id": "R3",
+      "field": "region",
+      "actual": [
+        false,
+        true,
+        false
+      ],
+      "expected": [
+        false,
+        true,
+        false
+      ],
+      "ok": true
+    },
+    {
+      "step": 12,
+      "id": "R1",
+      "field": "step",
+      "actual": 59,
+      "expected": 59,
+      "ok": true
+    },
+    {
+      "step": 13,
+      "id": "R1",
+      "field": "reverse",
+      "actual": true,
+      "expected": true,
+      "ok": true,
+      "snapshot": {
+        "frame": 49
+      }
+    },
+    {
+      "step": 14,
+      "id": "R1",
+      "field": "reset",
+      "actual": [
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        false
+      ],
+      "ok": true
+    }
+  ]
+}

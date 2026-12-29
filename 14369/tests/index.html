@@ -1,0 +1,41 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>现场复验</title><link rel="stylesheet" href="style.css"><style>:root{--hi:#b2f17b}iframe{width:100%;height:350px;border:0}pre{font-size:14px}</style><body>
+<main><header><h1>现场复验 · 14369</h1><nav><label><input id="bad" type="checkbox">故意改错一项</label><button class="hot" id="run">运行全部</button><button id="export">导出 JSON</button></nav></header>
+<section><b id="result">等待运行</b><pre id="summary"></pre></section><iframe title="被测工程" id="stage"></iframe></main>
+<script>
+const $=id=>document.getElementById(id),frame=$('stage'),sleep=n=>new Promise(r=>setTimeout(r,n))
+let rows=[],report
+function check(id,field,actual,expected,snapshot){
+ const ok=JSON.stringify(actual)===JSON.stringify(expected)
+ rows.push(structuredClone({step:rows.length+1,id,field,actual,expected,ok,snapshot}))
+}
+async function suite(){
+ $('run').disabled=true;rows=[];report=null;$('result').textContent='运行中…';$('summary').textContent=''
+ const bad=$('bad').checked,target=$('build')?.value||'reference'
+ try{
+ await new Promise((resolve,reject)=>{frame.onload=resolve;frame.src='../'+target+'/';setTimeout(()=>reject(Error('load timeout')),15000)})
+ let w=frame.contentWindow
+ for(let k=0;k<300&&!w.lab;k++)await sleep(40)
+ if(!w.lab)throw Error('scene timeout')
+ const l=w.lab,q=id=>w.document.getElementById(id),click=id=>q(id).click()
+ for(const [f,x] of [[0,130],[60,450],[105,690]]){
+ l.seek(f);let r=await l.report()
+ check('R2','frame '+f+' dx',Math.abs(r.dx)<=2,true,r)
+ check('R2','anchor '+f,q('boat').transform.baseVal.getItem(0).matrix.e,x)
+ check('R2','pixels '+f,r.counts,[0,0,0])
+ }
+ l.seek(60);click('shift');let diff=await l.report()
+ check('R3','injection dx',Math.round(diff.dx),bad?3:4,diff)
+ check('R3','region',diff.counts.map(x=>x>0),[false,true,false])
+ click('shift');click('left');check('R1','step',l.frame,59)
+ click('back');await sleep(350);click('stop');check('R1','reverse',l.frame<59,true,{frame:l.frame})
+ click('reset');check('R1','reset',[l.frame,q('shift').checked],[0,false])
+ }catch(e){check('ERR','exception',String(e.stack),null)}
+ const first=rows.find(x=>!x.ok),passed=rows.filter(x=>x.ok).length
+ report={target,bad,passed,total:rows.length,first:first||null,rows}
+ $('result').textContent=(first?'FAIL '+first.id+' · '+first.field:'PASS')+'  '+passed+'/'+rows.length
+ $('summary').textContent=rows.map(x=>[x.ok?'✓':'✗',x.step,x.id,x.field,'实得',JSON.stringify(x.actual),'判据',JSON.stringify(x.expected)].join(' ')).join('\n')
+ $('run').disabled=false;return report
+}
+$('run').onclick=suite
+$('export').onclick=()=>{if(!report)return;let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));a.download='report.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)}
+</script></body></html>

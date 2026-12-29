@@ -1,0 +1,38 @@
+path,source,author,method,version,rights,sha256
+.gitattributes,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da
+14369/CHECK.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,b099b296742172288cb89a566b0a28ddbe48dfb380ac18ee582810eb09ef005e
+14369/README.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,e88ad5d35f0a7c0bb7e0f2661db93f2ec82e18a8b383f470af5581456aae8edc
+14369/brief/revision.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,9e0d74489170878155d5de36e7e73657fba180e158c4b4e6bacd98c8ae853517
+14369/brief/task.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,192c2bdd6d6c83c24e863c9d8ac4d0eb19d64aadf40820b661453f0d97be04af
+14369/evidence/delta0.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,b917e216b3fbec96ad3762ac7f3871f7524ad526391ad9d4ab5701b0747c4dd2
+14369/evidence/delta105.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,b917e216b3fbec96ad3762ac7f3871f7524ad526391ad9d4ab5701b0747c4dd2
+14369/evidence/delta60.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,b917e216b3fbec96ad3762ac7f3871f7524ad526391ad9d4ab5701b0747c4dd2
+14369/evidence/design0.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,0a6ebcef76c7ad96883a90dd89f40aaf61d42001f6c5e22b676011a643075328
+14369/evidence/design105.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,07618168499ef84797868d696091bde46528639fe6c33327a93bcc27b15642ad
+14369/evidence/design60.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,58c54e3cf705f4acca4fc53bbbe920aff4fc4c481fa9fe578419b899e9bf2aa2
+14369/evidence/negative.json,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,c0f3754ba966ac454b2f13e437d14852df17df032ad1cb871a1830d342be1a2d
+14369/evidence/reference.json,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,ed9d1ef4fae757bf362e4c6549674f44089303a46dcad3e35d3eeb747adba729
+14369/evidence/render0.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,0a6ebcef76c7ad96883a90dd89f40aaf61d42001f6c5e22b676011a643075328
+14369/evidence/render105.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,07618168499ef84797868d696091bde46528639fe6c33327a93bcc27b15642ad
+14369/evidence/render60.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,58c54e3cf705f4acca4fc53bbbe920aff4fc4c481fa9fe578419b899e9bf2aa2
+14369/evidence/shift-1440.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,d281f29fb1932fbf84f011bd153419e8e75cb901b9d35c40408f195c599c1b5b
+14369/evidence/shift-390.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,cd3d807bd34bbbb8328cce84ba8a9069420099730dd46cbe573d3e05297b3172
+14369/evidence/start-1440.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,71059d7c959350143b1b4c00f2f330497d0134f3e07ac5bb4e902d049f19cdfa
+14369/evidence/start-390.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,eb2b67e402fea165ede1da79822e5fc320e27061f6482fc7fddf0c6081aab210
+14369/inputs/frame0.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,0a6ebcef76c7ad96883a90dd89f40aaf61d42001f6c5e22b676011a643075328
+14369/inputs/frame0.svg,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,8ac83ba25d318413a0e011b7e38de67c66f96a1f1f81b0de5b9bc058a6ffb8e1
+14369/inputs/frame105.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,07618168499ef84797868d696091bde46528639fe6c33327a93bcc27b15642ad
+14369/inputs/frame105.svg,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,9cea5d6cb3b4e48ef620d45db474245a077f5a8cd69ecc0616bce24e2de83677
+14369/inputs/frame60.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,58c54e3cf705f4acca4fc53bbbe920aff4fc4c481fa9fe578419b899e9bf2aa2
+14369/inputs/frame60.svg,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,7aa65cf33f085d78ab6e066894094f75ffefff7af174c59810770b41982fb6e3
+14369/inputs/guide.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,771e05de5be618d57c429512afd8b9c7996c045e7ae75bd29ab5f2c2fe245574
+14369/reference/BUILD.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,cf3bcba66d7f414c3966674ecc9cdd4d749912e2a35768da5c50f23b3fe1cf9b
+14369/reference/index.html,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,9f6003604b12b7d2910a7826d5a2b5cc592a6f0fa6f8f7b6ba4792721556ae4c
+14369/reference/motion.js,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,2c1aadc74b456e60d3f5204ada0580027ec01cb93eb4d67e472c9b77ef4644d7
+14369/reference/style.css,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,8a0a01fb3a496ff35e724434d9999ab98b75f1bdcaf317f435509feb659e7269
+14369/rubric/criteria.csv,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,46ae21207af2a830a760243ffec98e77f982288bb9c13876a40802895f9db7b7
+14369/tests/index.html,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,b6e404526b15ba419021463c7a586f2f3f729489cfb1072af5394692c4093af7
+14369/tests/style.css,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,8a0a01fb3a496ff35e724434d9999ab98b75f1bdcaf317f435509feb659e7269
+14369/verify.cjs,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,d96e0f861eb0bdc052626249a8f97ef974c747d4e85a2d27b4a30b30acaed821
+README.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,32878cf494d8e092c755eb0813b6328941a962f98d691f2d957f7de0a1945bda
+SOURCES.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,3f1a48a89e5126560a94328c7adb7028552a5b48df0614b846b8944c18f0693e

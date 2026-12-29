@@ -1,0 +1,5 @@
+编号,需求,操作,通过条件,可复核实测,证据,结论
+R1,用独立 SVG 图元重绘，时间尺从 0 到 120，正放和逆放都按 30 fps 推进。,关掉叠稿，从 60 后退一帧再逆放，最后复位。,先到 59，再小于 59，复位为 0。路线、站名和遮罩随时间更新。,"step=59 / reverse=True / reset=[0, False]","evidence/reference.json # 12,13,14 | evidence/start-1440.png",是
+R2,三个关键帧的船标定位要可量测，输出原图、实现图和差异图。,在 0、60、105 帧逐一生成报告。,原尺寸 900×360，船标中心横坐标分别为 130、450、690，偏差不超过 2 px。关键帧无非文字区意外差异。,"frame 0 dx=True / anchor 0=130 / pixels 0=[0, 0, 0] / frame 60 dx=True / anchor 60=450 / pixels 60=[0, 0, 0] / frame 105 dx=True / anchor 105=690 / pixels 105=[0, 0, 0]","evidence/reference.json # 1,2,3,4,5,6,7,8,9 | evidence/start-1440.png",是
+R3,能从差分图定位位置错误，导出三张无损 PNG。,选 60 帧，注入 +4 px 并生成报告，取消偏移重做。,偏差为 4±0.1 px，仅中区有差异，取消后归零。两档屏宽均能触及控件。,"injection dx=4 / region=[False, True, False]","evidence/reference.json # 10,11 | evidence/start-1440.png",是
+V,视觉,打开实测截图并核对实机,主体可见，重要读数未遮挡，操作区可用；任何一项不符判否,本机复核通过,evidence/start-1440.png | evidence/start-390.png,是
